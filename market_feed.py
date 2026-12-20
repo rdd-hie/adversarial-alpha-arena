@@ -73,7 +73,7 @@ class LiveMarketEngine:
 
     async def stream_ticks(self, queue: asyncio.Queue, max_ticks: int = 45):
         """Connects to live Binance trade WebSocket; falls back to GBM micro-tick stream if blocked."""
-        ws_url = f"wss://https://binance.com{self.symbol}@trade"
+        ws_url = f"wss://stream.https://binance.com{self.symbol}@trade{self.symbol}@trade"
         ticks_emitted = 0
 
         try:

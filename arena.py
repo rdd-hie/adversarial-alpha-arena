@@ -85,7 +85,7 @@ async def main():
     arbiter = BayesianArbiter(agents=agents, initial_capital=100000.0)
 
     queue: asyncio.Queue = asyncio.Queue()
-    stream_task = asyncio.create_task(feed.stream_ticks(queue, max_ticks=40))
+    stream_task = asyncio.create_task(feed.stream_ticks(queue, max_ticks=10000))
 
     debate_log: list[Text] = []
     tick_num = 0
